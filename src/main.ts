@@ -17,12 +17,12 @@ async function bootstrap() {
       transform: true,
     }),
   );
-
+  app.setGlobalPrefix('api');
   const filePath = path.resolve(__dirname, '../doc/api.yaml');
   const yamlContent = await fs.readFile(filePath, 'utf8');
   const swaggerDocument = yaml.load(yamlContent) as OpenAPIObject;
 
-  SwaggerModule.setup('api', app, swaggerDocument);
+  SwaggerModule.setup('api/docs', app, swaggerDocument);
 
   await app.listen(4000);
 }

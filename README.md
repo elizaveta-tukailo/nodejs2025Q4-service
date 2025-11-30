@@ -30,6 +30,14 @@ npm start
 
 The default port for Home Library Service is 4000. You may create your own .env file (based on the existing example) and specify any port to use as the default.
 
+```
+http://localhost:4000/api/docs
+```
+
+⚠️ Replace 4000 with the port defined in your .env file if you use a different one.
+
+All available endpoints, request bodies, and response schemas will be listed. You can send requests directly from the Swagger UI.
+
 ## Testing
 
 After application running open new terminal and enter:
