@@ -4,4 +4,6 @@ export const ERROR_MESSAGE = {
   INVALID_ID: 'No record found with ID:',
   INVALID_TRACK_DATA:
     'Request validation failed: name and duration are required',
+  ARTIST_INVALID_DATA:
+    'Request validation failed: name and grammy are required',
 };
