@@ -23,8 +23,8 @@ export class DataService<T extends DataRecord> {
     );
   }
 
-  findOne(id: string) {
-    const record = this.getRecord(id);
+  findOne(id: string, checkExists = true) {
+    const record = this.getRecord(id, checkExists);
     return this.plainToInstance(record);
   }
 
@@ -42,9 +42,9 @@ export class DataService<T extends DataRecord> {
     }
   }
 
-  getRecord(id: string) {
+  getRecord(id: string, checkExists = true) {
     const record = this.records[id];
-    if (!record) {
+    if (!record && checkExists) {
       throw new NotFoundException(`${ERROR_MESSAGE.INVALID_ID} ${id}`);
     }
     return record;

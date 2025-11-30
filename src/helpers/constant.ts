@@ -6,4 +6,5 @@ export const ERROR_MESSAGE = {
     'Request validation failed: name and duration are required',
   ARTIST_INVALID_DATA:
     'Request validation failed: name and grammy are required',
+  ALBUM_INVALID_DATA: 'Request validation failed: name and year are required',
 };
